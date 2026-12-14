@@ -1,0 +1,21 @@
+{
+  "name": "natal-chart-calculator",
+  "version": "1.0.0",
+  "description": "Natal (birth) chart, rising sign and transit calculator that runs in the browser. TR/EN.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "build": "vite build" },
+  "dependencies": {
+    "@photostructure/tz-lookup": "^11.8.0",
+    "astronomy-engine": "^2.1.19",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}
